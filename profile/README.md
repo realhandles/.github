@@ -31,6 +31,10 @@ npm is the exact code RealHandles runs.
 | [verify](https://github.com/realhandles/verify) | The reference verifier, published as `@realhandles/verify` |
 | [mcp](https://github.com/realhandles/mcp) | An MCP server for looking up and verifying identities |
 
+Written documentation, including how to verify an account, anchor an identity
+somewhere you control, and read a signed history, lives at
+[docs.realhandles.com](https://docs.realhandles.com).
+
 ```bash
 npm install @realhandles/verify
 ```
@@ -51,4 +55,6 @@ the key you pinned the first time you saw them.
 Questions, protocol proposals, and bug reports are welcome in
 [Discussions](https://github.com/orgs/realhandles/discussions).
 
-[realhandles.com](https://realhandles.com) and [the protocol in full](https://realhandles.com/spec)
+[realhandles.com](https://realhandles.com) to use it, [the docs](https://docs.realhandles.com) to
+learn how it works, and [the protocol in full](https://realhandles.com/spec) to implement against
+it.
